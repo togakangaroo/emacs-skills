@@ -45,7 +45,7 @@ Analyze a GitHub project's recent activity (PRs and issues) and produce a succin
 
 ### /pr-code-review-org
 
-Build an Emacs org document of a GitHub pull request's code changes for review. Each file and hunk is a heading; hunks link to the local checkout and show a diff block. Optionally adds short Haiku-written summaries to larger files and hunks.
+Build an Emacs org document of a GitHub pull request's code changes for review. Each file and hunk is a heading; hunks link to the local checkout and show a diff block. Optionally adds short Haiku-written summaries to larger files and hunks. The bundled `pr-review-mode` lets you write review comments in the document as `#+begin_outgoing-pr-comment` blocks, add them to a pending GitHub review, and submit it.
 
 ### /plantuml
 
