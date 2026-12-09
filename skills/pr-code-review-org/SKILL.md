@@ -32,7 +32,7 @@ Unless `--no-enrich` is passed, the script sends each prompt in `ENRICH_PROMPTS`
 
 Rendering then applies those results:
 - Files are ordered by pertinence, most central to the PR first. Hunks within a file keep their diff order.
-- A file with more than 3 review comments (replies included) gets a discussion paragraph at the top of its section, under the Status line.
+- A file with more than 3 review comments (replies included) gets a discussion paragraph at the top of its section, after the Status line and the file summary.
 - A file whose hunks are all trivial goes under a `** Trivial Changes Only` heading at the end of `Changes`. Within a mixed file, trivial hunks go under a `trivial changes` subheading.
 
 PR comment threads are fetched with `gh api`. A review thread appears inline, directly after the diff line it refers to, and each comment links back to its PR comment. A comment whose line isn't in any hunk goes under its file, and conversation comments go under a `Discussion` section. They are rendered as quote blocks, not headings, so they don't affect the structure.

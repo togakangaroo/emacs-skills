@@ -320,10 +320,10 @@ def render_file(
         f"  Status: {changed_file.status}\n"
     )
     out = [heading]
-    if discussion := enrichment.get("discussion", {}).get(changed_file.path):
-        out.append(f"\n{discussion}\n")
     if summary := enrichment.get("files", {}).get(changed_file.path):
         out.append(f"\n{summary}\n")
+    if discussion := enrichment.get("discussion", {}).get(changed_file.path):
+        out.append(f"\n{discussion}\n")
     out.append("\n")
     out += [render_thread(thread) for _, thread in placed.get(("file", changed_file.path), [])]
 
